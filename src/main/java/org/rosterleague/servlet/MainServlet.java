@@ -54,35 +54,35 @@ public class MainServlet extends HttpServlet {
             ejbRequest.createTeamInLeague(new TeamDetails("T10", "Land Otters", "Tahoe City"), "L4");
 
             // Players, Team T1
-            ejbRequest.createPlayer("P1", "Phil Jones", "goalkeeper", 100.00);
+            ejbRequest.createPlayer("P1", "Phil Jones", "goalkeeper", 100.00,"UK;EU");
             ejbRequest.addPlayer("P1", "T1");
 
-            ejbRequest.createPlayer("P2", "Alice Smith", "defender", 505.00);
+            ejbRequest.createPlayer("P2", "Alice Smith", "defender", 505.00,"UK;USA");
             ejbRequest.addPlayer("P2", "T1");
 
-            ejbRequest.createPlayer("P3", "Bob Roberts", "midfielder", 65.00);
+            ejbRequest.createPlayer("P3", "Bob Roberts", "midfielder", 65.00,"Germany;Poland");
             ejbRequest.addPlayer("P3", "T1");
 
-            ejbRequest.createPlayer("P4", "Grace Phillips", "forward", 100.00);
+            ejbRequest.createPlayer("P4", "Grace Phillips", "forward", 100.00,"Poland; Norway");
             ejbRequest.addPlayer("P4", "T1");
 
-            ejbRequest.createPlayer("P5", "Barney Bold", "defender", 100.00);
+            ejbRequest.createPlayer("P5", "Barney Bold", "defender", 100.00,"Scotland; Ireland");
             ejbRequest.addPlayer("P5", "T1");
 
             // Players, Team T2
-            ejbRequest.createPlayer("P6", "Ian Carlyle", "goalkeeper", 555.00);
+            ejbRequest.createPlayer("P6", "Ian Carlyle", "goalkeeper", 555.00, "Ireland; UK");
             ejbRequest.addPlayer("P6", "T2");
 
-            ejbRequest.createPlayer("P7", "Rebecca Struthers", "midfielder", 777.00);
+            ejbRequest.createPlayer("P7", "Rebecca Struthers", "midfielder", 777.00, "Ireland; Scotland");
             ejbRequest.addPlayer("P7", "T2");
 
-            ejbRequest.createPlayer("P8", "Anne Anderson", "forward", 65.00);
+            ejbRequest.createPlayer("P8", "Anne Anderson", "forward", 65.00, "Scotland, UK");
             ejbRequest.addPlayer("P8", "T2");
 
-            ejbRequest.createPlayer("P9", "Jan Wesley", "defender", 100.00);
+            ejbRequest.createPlayer("P9", "Jan Wesley", "defender", 100.00, "Spain; Portugal");
             ejbRequest.addPlayer("P9", "T2");
 
-            ejbRequest.createPlayer("P10", "Terry Smithson", "midfielder", 100.00);
+            ejbRequest.createPlayer("P10", "Terry Smithson", "midfielder", 100.00, "Poland; Slovakia");
             ejbRequest.addPlayer("P10", "T2");
 
             // Players, Team T3

@@ -21,6 +21,8 @@ public interface Request {
 
     void createPlayer(String id, String name, String position, double salary);
 
+    void createPlayer(String id, String name, String position, double salary,String countries);
+
     void createTeamInLeague(TeamDetails teamDetails, String leagueId);
 
     void dropPlayer(String playerId, String teamId);
